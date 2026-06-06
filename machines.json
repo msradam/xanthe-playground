@@ -1,0 +1,7 @@
+{
+  "tic-tac-toe": "machines/tic-tac-toe.ts#ticTacToe",
+  "water-jugs": "machines/water-jugs.ts#waterJugs",
+  "river-crossing": "machines/river-crossing.ts#riverCrossing",
+  "incident": "machines/incident.ts#incident",
+  "coffee": "machines/coffee.ts#coffee"
+}

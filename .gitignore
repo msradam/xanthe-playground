@@ -1,0 +1,5 @@
+node_modules/
+.xanthe-playground/
+.mcp.json
+*.log
+.DS_Store

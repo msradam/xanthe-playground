@@ -1,0 +1,19 @@
+{
+  "name": "xanthe-playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Drive plain XState machines on rails over MCP, using Xanthe. Includes machines adapted from Stately's own @statelyai/agent examples.",
+  "license": "MIT",
+  "scripts": {
+    "play": "./xanthe-playground.sh",
+    "install:config": "node gen-config.mjs"
+  },
+  "dependencies": {
+    "xanthe": "github:msradam/xanthe#v0.1.0",
+    "xstate": "5.32.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
