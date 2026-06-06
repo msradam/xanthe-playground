@@ -77,4 +77,4 @@ how the validator and ledger work.
 
 ## License
 
-MIT. The three adapted machines carry Stately's MIT copyright; see `NOTICE`.
+Apache-2.0. The three adapted machines carry Stately's MIT copyright; see `NOTICE`.
